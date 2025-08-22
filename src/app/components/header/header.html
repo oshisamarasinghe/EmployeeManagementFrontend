@@ -1,0 +1,40 @@
+<mat-toolbar color="green" class="header-toolbar header-card mat-elevation-z2">
+  <div class="toolbar-content">
+    <!-- Left Section -->
+    <div class="left-section">
+      <mat-icon class="logo-icon" datasrc="/asserts/logo.png"></mat-icon>
+      <span class="toolbar-title">Employee Management System</span>
+      <span class="version-badge">v2.0</span>
+    </div>
+
+    <!-- Center Section -->
+    <div class="center-section">
+      <div class="breadcrumb">
+        <mat-icon>home</mat-icon>
+        <span>Dashboard</span>
+        <mat-icon>chevron_right</mat-icon>
+        <span>Employees</span>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <button mat-icon-button class="toolbar-button" matTooltip="Notifications">
+        <mat-icon>notifications</mat-icon>
+      </button>
+      <button mat-icon-button class="toolbar-button" matTooltip="Settings">
+        <mat-icon>settings</mat-icon>
+      </button>
+      <div class="user-profile">
+        <mat-icon class="user-avatar">account_circle</mat-icon>
+        <div class="user-info">
+          <span class="user-name">John Admin</span>
+          <span class="user-role">Administrator</span>
+        </div>
+      </div>
+      <button mat-icon-button class="toolbar-button" matTooltip="Logout">
+        <mat-icon>logout</mat-icon>
+      </button>
+    </div>
+  </div>
+</mat-toolbar>
